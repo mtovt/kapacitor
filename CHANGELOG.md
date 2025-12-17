@@ -1,4 +1,59 @@
-CHANGELOG for Kapacitor master commit a5105f93afd2475ad7f3dc55eba21a8bfef52ce1
+## v1.8.3 [unreleased]
+
+### Other
+
+1. [2868](https://github.com/influxdata/kapacitor/pull/2868): Upgrade Go to 1.25.3
+
+## v1.8.2 [2025-09-29]
+
+### Features
+
+1. [2865](https://github.com/influxdata/kapacitor/pull/2865): Support InfluxDB v3 ping endpoint
+
+## v1.8.1 [2025-09-08]
+
+### Other
+
+1. [2860](https://github.com/influxdata/kapacitor/pull/2860): Upgrade golang.org/x/oauth2 from 0.23.0 to 0.27.0
+1. [2864](https://github.com/influxdata/kapacitor/pull/2864): Upgrade Go to 1.24.6
+
+## v1.8.0 [2025-06-26]
+----------------------
+
+⚠️ Python based UDFs no longer automatically support Python2.  This change is part of our effort to follow modern security best practices. Note that as a courtesy to some users legacy Python2 compatible UDF agent code has been moved to the directory `/udf/agent/py2`. Further details can be found in the `README.md` in that directory.
+
+### Other
+
+1. [2845](https://github.com/influxdata/kapacitor/pull/2845): Python2 UDFs no longer supported and CI changes
+   1. Internal build image reverted to `cross-builder`
+   2. Reference GO version upgraded to 1.23.9
+   3. Python based UDFs no longer automatically support Python2. This change is part of our effort to follow modern security best practices. Note that as a courtesy to some users legacy Python2 compatible UDF agent code has been moved to the directory `/udf/agent/py2`. Further details can be found in the `README.md` in that directory.
+2. [2855](https://github.com/influxdata/kapacitor/pull/2855): Upgrade go-lang JWT library to v4 v4.5.2
+
+## v1.7.7 [2025-05-27]
+----------------------
+
+### Other
+
+1. [2850](https://github.com/influxdata/kapacitor/pull/2850): Python2 UDFs Deprecated - Support for Python 2-based UDFs is deprecated as of Kapacitor 1.7.7 and will be removed in Kapacitor 1.8.0. Please update your UDFs to be Python 3-compatible before upgrading. This change is part of our effort to follow modern security best practices.
+2. [2852](https://github.com/influxdata/kapacitor/pull/2852): Upgrade Go to 1.22.12
+
+## v1.7.6 [2024-10-28]
+----------------------
+
+### Features
+
+1. [2834](https://github.com/influxdata/kapacitor/pull/2834): Kafka event handler - add SASL OAUTH token refreshing
+2. [2832](https://github.com/influxdata/kapacitor/pull/2832): Kafka event handler - allow setting and sending SASL extensions
+
+### Bug Fixes
+
+1. [2831](https://github.com/influxdata/kapacitor/pull/2831): Using UTC timezone for alert levels
+1. [2833](https://github.com/influxdata/kapacitor/pull/2833): Fix Kafka mock server
+
+### Other
+
+1. [2835](https://github.com/influxdata/kapacitor/pull/2835): Upgrade Go to 1.22.7
 
 ## v1.7.5 [2024-06-12]
 ----------------------

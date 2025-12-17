@@ -1057,6 +1057,7 @@ func (a *alertState) BufferedBatch(b edge.BufferedBatchMessage) (edge.Message, e
 	if a.n.a.AllFlag || l == alert.OK {
 		t = begin.Time()
 	}
+	t = t.UTC()
 
 	//  Drop inhibited alert altogether
 	if a.n.et.tm.AlertService.IsInhibited(a.n.a.Category, begin.Tags()) {

@@ -4,6 +4,7 @@
 #   pip install protobuf==3.11.1
 from __future__ import absolute_import
 
+import inspect
 import sys
 from . import udf_pb2
 from threading import Lock, Thread
@@ -15,14 +16,8 @@ except ImportError:
 
 
 # Setup default in/out io
-defaultIn = sys.stdin
-defaultOut = sys.stdout
-
-# Check for python3
-# https://stackoverflow.com/a/38939320/703144
-if sys.version_info >= (3, 0):
-    defaultIn = sys.stdin.buffer
-    defaultOut = sys.stdout.buffer
+defaultIn = sys.stdin.buffer
+defaultOut = sys.stdout.buffer
 
 import io
 import traceback
@@ -32,7 +27,6 @@ import struct
 
 import logging
 logger = logging.getLogger()
-
 
 # The Agent calls the appropriate methods on the Handler as requests are read off STDIN.
 #
